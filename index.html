@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Perfil de usuario - Ejercicio práctico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Usuario</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #e24acb;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    article, section {
+      margin-bottom: 30px;
+    }
+
+    h2 {
+      color: #e24abc;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background: #f0f4f8;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    button {
+      background: #ea56cc;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #b635b8;
+    }
+
+    img {
+      display: block;
+      margin: 15px auto;
+      border-radius: 50%;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      background: #e24aad;
+      color: white;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Perfil de Usuario</h1>
+  </header>
+
+  <main>
+    <article>
+      <h2>Biografía</h2>
+      <p>Hola, soy <strong>Brenda Alcoba</strong>. Estudiante de Ingeniería en Sistemas de la Universidad Tecnológica Nacional.</p>
+    </article>
+
+    <section>
+      <h2>Detalles de contacto</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Email</th>
+            <th>Teléfono</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>brendaalcoba7676@gmail.com</td>
+            <td>2613252505</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Actualizar perfil</h2>
+      <form>
+        <label>Nombre:
+          <input type="text" name="nombre" placeholder="Escribe tu nombre">
+        </label>
+        <label>Email:
+          <input type="email" name="email" placeholder="ejemplo@correo.com">
+        </label>
+        <label>Biografía:
+          <textarea name="bio" rows="4" placeholder="Escribe algo sobre ti..."></textarea>
+        </label>
+        <button type="submit">Guardar</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Imagen de perfil</h2>
+      <img src="https://i.pinimg.com/236x/cf/06/42/cf06421459fb53ba866bf8c201ddac18.jpg" alt="Foto de perfil" width="200">
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Perfil de Usuario</p>
+  </footer>
+</body>
+</html>
